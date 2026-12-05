@@ -87,7 +87,7 @@ We used Claude (Anthropic) as an AI assistant during this project. It was used t
 - write the starter code for the notebooks (data cleaning, models, bias audit, explainer, repeated splits) and the Gradio app, which we ran on our data, checked and revised;
 - check our dataset file and results (row and column counts, how "NA" and "None" values are coded, outlier houses, and issues in our outputs).
 
-We did the following ourselves: choosing the final dataset version, downloading it, confirming its license on the Kaggle page, running and checking the notebooks, building the architecture diagram in Word, taking the screenshots, formatting the documents, checking the references, and deciding which cleaning steps and target metrics to adopt. [Confirm this list is true for your group and add who ran the notebooks.]
+We did the following ourselves: choosing the final dataset version, downloading it, confirming its license on the Kaggle page, running and checking the notebooks, building the architecture diagram in Word, taking the screenshots, formatting the documents, checking the references, and deciding which cleaning steps and target metrics to adopt.
 
 ## References
 De Cock, D. (2011). Ames, Iowa: Alternative to the Boston Housing data as an end of semester regression project. *Journal of Statistics Education, 19*(3). http://jse.amstat.org/v19n3/decock.pdf
