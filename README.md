@@ -7,7 +7,7 @@
 ## Team
 | Member | Role | Main files |
 |---|---|---|
-| John Benedict Z. Bengcolita | Data, cleaning, preprocessing | `01_data_cleaning.ipynb`, `data/` |
+| John Benedict Z. Bengcolita | Data, cleaning, preprocessing, and finalizing | `01_data_cleaning.ipynb`,  ` Master_Notebook.ipynb`, `data/` |
 | Dave Weckl O. Geonzon | Models, tuning, evaluation | `02_models.ipynb`, `models/`, `results/` |
 | Jan Andrie Waper | Bias audit, explainer, Gradio app | `03_audit_explainer_app.ipynb`, `screenshots/` |
 
